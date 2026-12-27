@@ -1,3 +1,23 @@
+# 电气工程师模拟器
+
+在虚拟控制柜里摆放元件、接线、送电和排查故障。仿真引擎按实际接线计算电路状态，供教学练习使用。
+
+[打开在线演示](https://johnhuasheng.github.io/project-gallery/play/engineer-simulator/) · [手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/engineer-simulator/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [操作文档](https://github.com/johnhuasheng/engineer-simulator/tree/main/docs)
+- [仿真源码](https://github.com/johnhuasheng/engineer-simulator/tree/main/src)
+- [测试报告](https://github.com/johnhuasheng/engineer-simulator/blob/main/TEST_REPORT.md)
+
+手机可查看项目介绍。在线操作建议使用电脑，部分交互依赖键盘、鼠标或 WebGL。
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
 # 电气工程师模拟器（Engineer Simulator）
 
 在虚拟控制柜里安装元件、接线、送电、排障的教学游戏。电机转不转，由仿真引擎按你的实际接线算出来。
